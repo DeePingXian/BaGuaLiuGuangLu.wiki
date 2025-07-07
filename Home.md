@@ -23,9 +23,9 @@
 
 ## 章節
 
-1. 電路板
-2. 外殼
-3. 組裝
+1. <a href="https://github.com/DeePingXian/BaGuaLiuGuangLu/wiki/%E9%9B%BB%E8%B7%AF%E6%9D%BF">電路板</a>
+2. <a href="https://github.com/DeePingXian/BaGuaLiuGuangLu/wiki/%E5%A4%96%E6%AE%BC">外殼</a>
+3. <a href="https://github.com/DeePingXian/BaGuaLiuGuangLu/wiki/%E7%B5%84%E8%A3%9D">組裝</a>
 
 ## Q&A
 Q：為何選擇Raspberry Pi Pico 2 W，而不是較便宜之ESP32？  
