@@ -25,7 +25,8 @@
 
 1. <a href="https://github.com/DeePingXian/BaGuaLiuGuangLu/wiki/%E9%9B%BB%E8%B7%AF%E6%9D%BF">電路板</a>
 2. <a href="https://github.com/DeePingXian/BaGuaLiuGuangLu/wiki/%E5%A4%96%E6%AE%BC">外殼</a>
-3. <a href="https://github.com/DeePingXian/BaGuaLiuGuangLu/wiki/%E7%B5%84%E8%A3%9D">組裝</a>
+3. [木紋塗裝示範](https://github.com/DeePingXian/BaGuaLiuGuangLu/wiki/%E6%9C%A8%E7%B4%8B%E5%A1%97%E8%A3%9D%E7%A4%BA%E7%AF%84%E6%95%99%E5%AD%B8)
+4. <a href="https://github.com/DeePingXian/BaGuaLiuGuangLu/wiki/%E7%B5%84%E8%A3%9D">組裝</a>
 
 ## Q&A
 Q：為何選擇Raspberry Pi Pico 2 W，而不是較便宜之ESP32？  
