@@ -32,7 +32,7 @@
 Q：為何選擇Raspberry Pi Pico 2 W，而不是較便宜之ESP32？  
 A：整體程式是在ESP32-C6上開發完成的，不過ESP32版本較混亂，燒錄韌體也較麻煩，考慮到推廣的便利性，後續改為RPi Pico 2 W。  
 &nbsp;&nbsp;&emsp;RPi Pico還搭載開關電源(RT6154A)，轉換效率、輸出功率都較ESP32慣用之LDO高，不過成本較高。  
-&nbsp;&nbsp;&emsp;使用RPi Pico也因本人無法處理RM2無線模組(CYW43439)，無法將MCU整合進電路板節省空間。
+&nbsp;&nbsp;&emsp;使用RPi Pico 2 W也因本人無法處理上面那個RM2無線模組(CYW43439)，無法將開發板整合進電路板節省空間、成本。
 
 Q：考慮加入快充協議支援嗎？  
 A：加入QC、PD等快充功能會增加電路複雜性、零件成本，故目前僅維持基本的5V輸入輸出。
@@ -50,3 +50,5 @@ A：本人不懂機械結構設計，力有未逮。
 ## 沒啥機會處理的待辦事項
 - 將外殼頂面和上段合併，加強結構強度、降低組合難度（不過會增加自行塗裝的難度）
 - 增加程式、外殼塗裝簡介
+
+<p align="right"><a href="https://www.facebook.com/DeePingXian">地平線 DeePingXian</a></p>
